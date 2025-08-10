@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLP HTML Assignemnt Week 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        header, section, footer {
+            margin-bottom: 2rem;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #eee;
+        }
+        form {
+            background-color: #fff;
+            padding: 1.5rem;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            max-width: 500px;
+        }
+        fieldset {
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            padding: 1rem;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 0.5rem;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 0.4rem;
+            margin-top: 0.2rem;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTML5 Enhanced Form</h1>
+    <p>This page demonstrates HTML5's, lists, tables, media, and a fully functional form with validation.</p>
+</header>
+
+<section>
+    <h2>PLP Semester Modules</h2>
+    <ul>
+        <li>Python</li>
+        <li>Web Development</li>
+        <li>Databases</li>
+        <li>Startups</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Web Development Resources</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Resource Name</th>
+                <th>Type</th>
+                <th>Website</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>MDN Web Docs</td>
+                <td>Documentation</td>
+                <td><a href="https://developer.mozilla.org" target="_blank">Visit</a></td>
+            </tr>
+            <tr>
+                <td>W3Schools</td>
+                <td>Tutorial</td>
+                <td><a href="https://www.w3schools.com" target="_blank">Visit</a></td>
+            </tr>
+            <tr>
+                <td>freeCodeCamp</td>
+                <td>Learning Platform</td>
+                <td><a href="https://www.freecodecamp.org" target="_blank">Visit</a></td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Featured Video</h2>
+       <iframe width="420" height="315"
+src="https://www.youtube.com/embed/vzGllw18DkA">
+</iframe>
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+    <form action="#" method="post" autocomplete="on">
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+            
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="John Doe" required minlength="3">
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="18" max="100" required>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Account Details</legend>
+            
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" pattern="[A-Za-z0-9_]{5,15}" placeholder="5-15 characters" required>
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="6" required>
+            
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" minlength="6" required>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Preferences</legend>
+            
+            <label for="language">Preferred Language:</label>
+            <select id="language" name="language" required>
+                <option value="">Select one...</option>
+                <option value="python">Python</option>
+                <option value="javascript">JavaScript</option>
+                <option value="java">Java</option>
+                <option value="csharp">C#</option>
+            </select>
+            
+            <label>
+                <input type="checkbox" name="newsletter"> Subscribe to newsletter
+            </label>
+        </fieldset>
+        
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Tapiwa Kganakga</p>
+</footer>
+
+</body>
+</html>
